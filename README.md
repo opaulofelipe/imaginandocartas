@@ -27,10 +27,4 @@ Sorteador minimalista de cartas de conceitos inspirado no jogo de tabuleiro **Co
 
 ## Como executar
 
-Por usar módulos ES (`type="module"`), sirva a pasta por um servidor HTTP estático local:
-
-```bash
-python3 -m http.server 8000
-```
-
-Depois abra `http://localhost:8000` no navegador.
+Basta abrir o arquivo `index.html` diretamente no navegador (não precisa de servidor nem de instalação).

@@ -1,4 +1,5 @@
-import { CATEGORIES, DIFFICULTIES, ITEMS } from './data/items.js';
+(() => {
+  const { CATEGORIES, DIFFICULTIES, ITEMS } = window.IMAGINANDO_DATA;
 
 /**
  * Minimalist geometric suit glyphs (1.5px stroke) for playing-card corner indices.
@@ -508,4 +509,5 @@ function init() {
   bindEvents();
 }
 
-init();
+  init();
+})();

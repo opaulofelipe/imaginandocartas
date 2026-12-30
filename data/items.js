@@ -3,39 +3,40 @@
  * Inspirado no jogo de tabuleiro Concept (Fácil, Difícil e Desafiador).
  */
 
-export const DIFFICULTIES = {
-  facil: {
-    id: 'facil',
-    label: 'Fácil',
-    level: 1,
-    description: 'Conceitos diretos e cotidianos'
-  },
-  dificil: {
-    id: 'dificil',
-    label: 'Difícil',
-    level: 2,
-    description: 'Obras, nomes e referências culturais'
-  },
-  desafiador: {
-    id: 'desafiador',
-    label: 'Desafiador',
-    level: 3,
-    description: 'Eventos, expressões e ideias abstratas'
-  }
-};
+(() => {
+  const DIFFICULTIES = {
+    facil: {
+      id: 'facil',
+      label: 'Fácil',
+      level: 1,
+      description: 'Conceitos diretos e cotidianos'
+    },
+    dificil: {
+      id: 'dificil',
+      label: 'Difícil',
+      level: 2,
+      description: 'Obras, nomes e referências culturais'
+    },
+    desafiador: {
+      id: 'desafiador',
+      label: 'Desafiador',
+      level: 3,
+      description: 'Eventos, expressões e ideias abstratas'
+    }
+  };
 
-export const CATEGORIES = [
-  { id: 'filmes', label: 'Filmes e Séries' },
-  { id: 'famosos', label: 'Pessoas Famosas' },
-  { id: 'historia', label: 'Personalidades Históricas' },
-  { id: 'acontecimentos', label: 'Acontecimentos' },
-  { id: 'objetos', label: 'Objetos' },
-  { id: 'animais', label: 'Animais' },
-  { id: 'comidas', label: 'Comidas e Bebidas' },
-  { id: 'lugares', label: 'Lugares e Monumentos' },
-  { id: 'personagens', label: 'Personagens e Mitologia' },
-  { id: 'conceitos', label: 'Expressões e Conceitos' }
-];
+  const CATEGORIES = [
+    { id: 'filmes', label: 'Filmes e Séries' },
+    { id: 'famosos', label: 'Pessoas Famosas' },
+    { id: 'historia', label: 'Personalidades Históricas' },
+    { id: 'acontecimentos', label: 'Acontecimentos' },
+    { id: 'objetos', label: 'Objetos' },
+    { id: 'animais', label: 'Animais' },
+    { id: 'comidas', label: 'Comidas e Bebidas' },
+    { id: 'lugares', label: 'Lugares e Monumentos' },
+    { id: 'personagens', label: 'Personagens e Mitologia' },
+    { id: 'conceitos', label: 'Expressões e Conceitos' }
+  ];
 
 const RAW_ITEMS = [
   // =========================================================================
@@ -649,9 +650,16 @@ const RAW_ITEMS = [
   ['Sexto Sentido', 'conceitos', 'desafiador']
 ];
 
-export const ITEMS = RAW_ITEMS.map(([title, category, difficulty], index) => ({
-  id: index + 1,
-  title,
-  category,
-  difficulty
-}));
+  const ITEMS = RAW_ITEMS.map(([title, category, difficulty], index) => ({
+    id: index + 1,
+    title,
+    category,
+    difficulty
+  }));
+
+  window.IMAGINANDO_DATA = {
+    DIFFICULTIES,
+    CATEGORIES,
+    ITEMS
+  };
+})();
